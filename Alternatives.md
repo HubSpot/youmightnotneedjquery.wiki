@@ -2,4 +2,4 @@ Sometimes it's nice to have a well-tested library, but you don't need all of jQu
 
 ### Elements
 
-- Class manipulation: [toddmotto/apollo](https://github.com/toddmotto/apollo)  |
+- Class manipulation: [toddmotto/apollo](https://github.com/toddmotto/apollo)
