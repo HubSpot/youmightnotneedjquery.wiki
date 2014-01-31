@@ -1,0 +1,1 @@
+Obviously you should choose a project based on many factors, and there are many great libraries which do depend on jQuery.  This page serves as a listing of alternatives which don't require jQuery, and might actually be better.
