@@ -1,0 +1,1 @@
+Using vanilla js can have performance implications vs. using jQuery.  This page exists as a place to keep track of those variations.
