@@ -1,0 +1,1 @@
+- In IE8, the native clone method also clones event handlers.  This can cause strange behavior if you clone a node which you have used attachEvent on.  http://yuilibrary.com/projects/yui3/ticket/2528759
