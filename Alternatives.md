@@ -2,7 +2,7 @@ Sometimes it's nice to have a well-tested library, but you don't need all of jQu
 
 ### Elements
 
-- A subset of jQuery (choose between 41 jQuery methods in the online builder) [rosell-dk/picoQuery]: (https://github.com/rosell-dk/picoQuery)
+- A subset of jQuery (choose between 41 jQuery methods in the online builder) [rosell-dk/picoQuery](https://github.com/rosell-dk/picoQuery)
 - Class manipulation: [toddmotto/apollo](https://github.com/toddmotto/apollo)
 - Cross-browser element class manipulation: [component/classes](https://github.com/component/classes)
 
